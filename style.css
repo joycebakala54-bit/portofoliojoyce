@@ -1,0 +1,80 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: blueviolet;
+    color: black;
+}
+.header-container {
+   display:flex;
+   align-items: flex-start;
+   gap: 100px;
+   padding: 20px;
+   justify-content: flex-start;
+   color: white;
+}
+.profile-pic{
+    width: 150px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8%;
+}
+
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+h2{
+    text-align: center;
+    color: aliceblue;
+    margin-bottom: 30px;
+}
+.hero {
+    background: fixed 0000;
+    color: aliceblue;
+    text-align: center;
+    padding: 80px 20px;
+}
+.hero h1{
+    margin: 0;
+    font-size: 2.5em;
+}
+.section-presentation{
+    padding: 60px 0;
+    background: rgb(114, 10, 83);
+    text-align: center;
+}
+.section-presentation p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+/* animation des cartes*/
+.section-services {
+padding: 60px 0
+}
+.projet-card{
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(red, green, blue, alpha);
+    transition: 0.3s;
+}
+.projet-card:hover {
+    transform: translate(-5px);
+}
+.icon{
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* texte se trouvant dans les cartes*/
+.projet-card h3{
+    color: rgb(137, 99, 124);
+    margin-bottom: 15px;
+}
+ img
